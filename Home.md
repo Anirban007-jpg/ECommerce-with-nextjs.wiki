@@ -2,7 +2,7 @@ Welcome to the ECommerce-with-nextjs wiki!
 This project will contain:
 1. Invoice Generation
 2. Importing/Exporting data from CSV or excel file
-3. Multiple photo/file upload
+3. Multiple photo/file upload and download
 4. Email Sending Functionality using SendGrid
 5. Recaptcha design 
 6. Social Login
